@@ -1,0 +1,35 @@
+/* ================= PAGINATION ================= */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 50px;
+}
+
+.pagination button {
+  width: 55px;
+  height: 55px;
+  border: none;
+  background: #f9f1e7;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.pagination button:hover {
+  background: #b88e2f;
+  color: #fff;
+}
+
+.pagination .active {
+  background: #b88e2f;
+  color: #fff;
+}
+
+.pagination .next {
+  width: auto;
+  padding: 0 25px;
+}

@@ -1,0 +1,166 @@
+/* ================= GLOBAL SAFETY ================= */
+body {
+  overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+/* ================= SECTION ================= */
+.inspiration {
+  height: 70vh;
+  background: #fcf8f3;
+  padding: 80px 100px;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden; /* prevent slider overflow */
+}
+
+/* ================= LEFT CONTENT ================= */
+.inspiration-left {
+  flex: 1;
+}
+
+.inspiration-left h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.inspiration-left p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 30px;
+  max-width: 400px;
+}
+
+.inspiration-left button {
+  background: #b88e2f;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* ================= RIGHT / SLIDER ================= */
+.inspiration-right {
+  flex: 1.5;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* Swiper wrapper */
+.room-slider {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ================= SLIDE CARD ================= */
+.slide-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: visible; /* 🔥 ensures slide-info is visible */
+}
+
+/* Image inside slide */
+.slide-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+  z-index: 1;
+  display: block;
+}
+
+/* ================= SLIDE INFO ================= */
+.slide-info {
+  position: absolute;
+  bottom: 200px;
+  left: 30px;
+  background: rgba(255, 255, 255, 0.95); /* optional transparency */
+  padding: 15px 20px;
+  z-index: 100; /* important to appear above image */
+  width: 217px;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.slide-info span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #777;
+}
+
+.slide-info h4 {
+  font-size: 24px;
+  margin-top: 5px;
+  font-weight: 600;
+}
+
+/* ================= SWIPER CONTROLS ================= */
+.room-slider .swiper-button-next,
+.room-slider .swiper-button-prev {
+  color: #b88e2f;
+}
+
+.room-slider .swiper-pagination-bullet {
+  background: #d8d8d8;
+  opacity: 1;
+}
+
+.room-slider .swiper-pagination-bullet-active {
+  background: #b88e2f;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .inspiration {
+    padding: 60px 40px;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .inspiration-left {
+    text-align: center;
+  }
+
+  .inspiration-left p {
+    margin: 0 auto 30px;
+  }
+
+  .inspiration-right {
+    width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .inspiration {
+    padding: 40px 20px;
+  }
+
+  .inspiration-left h2 {
+    font-size: 24px;
+  }
+
+  .slide-card img {
+    min-height: 280px;
+  }
+
+  .slide-info {
+    bottom: 15px;
+    left: 15px;
+    padding: 12px 15px;
+  }
+
+  .slide-info h4 {
+    font-size: 16px;
+  }
+}

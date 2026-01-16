@@ -1,0 +1,104 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  height: 90vh;
+  background-image: url("/hero-bg2.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 100px;
+  font-family: Arial, sans-serif;
+}
+
+/* Card */
+.hero-content {
+  background-color: #fff3e3;
+  padding: 40px;
+  width: 643px;
+  height: 443px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-tag {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+.hero-content h1 {
+  margin: 15px 0;
+  font-size: 52px;
+  font-weight: 700;
+  color: #b88e2f;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 24px;
+  color: #555;
+}
+
+/* Button */
+.hero-btn {
+  width: 222px;
+  height: 64px;
+  margin-top: 25px;
+  padding: 12px 30px;
+  border: none;
+  background-color: #b88e2f;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero-btn:hover {
+  background-color: #9c7a25;
+}
+
+
+
+/* * Mobile */ 
+@media (max-width: 576px) {
+
+  .hero-content {
+    padding-left: 20px;
+  }
+
+    .hero-tag {
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+.hero-content h1 {
+  margin: 15px 0;
+  font-size: 36px;
+}
+
+.hero-content p {
+  font-size: 15px;
+  line-height: 22px;
+
+}
+
+/* Button */
+.hero-btn {
+  width: 172px;
+  height: 54px;
+  margin-top: 25px;
+  padding: 12px 30px;
+
+}
+
+
+}

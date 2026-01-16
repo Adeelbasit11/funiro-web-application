@@ -1,0 +1,58 @@
+.contact-header {
+  width: 100%;
+  padding: 100px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.contact-header h1 {
+  font-size: 36px;
+  font-weight: 600;
+  font-family: sans-serif;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.contact-header p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 14px;
+  
+  line-height: 1.8;
+  color: #9f9f9f;
+}
+
+/* ===================== */
+/* RESPONSIVE BREAKPOINTS */
+/* ===================== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .contact-header {
+    padding: 80px 20px;
+  }
+
+  .contact-header h1 {
+    font-size: 30px;
+  }
+
+  .contact-header p {
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .contact-header {
+    padding: 60px 16px;
+  }
+
+  .contact-header h1 {
+    font-size: 24px;
+  }
+
+  .contact-header p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+}
